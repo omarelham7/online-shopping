@@ -1,0 +1,391 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7f8fc;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #101d3a;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span,
+footer span {
+    color: #ff9f1c;
+}
+
+.logo p {
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 4px;
+    color: #ddd;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff9f1c;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(10, 20, 45, 0.75),
+        rgba(10, 20, 45, 0.75)),
+        url("images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #ffb13b;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #ff9f1c;
+    color: #101d3a;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* Section Titles */
+section {
+    scroll-margin-top: 15px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #101d3a;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Categories */
+.categories {
+    padding: 70px 7%;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    background-color: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.13);
+}
+
+.category-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.category-card h3 {
+    color: #101d3a;
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Products */
+.products {
+    padding: 70px 7%;
+    background-color: #eef1f8;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 22px;
+    text-align: center;
+}
+
+.product-info h3 {
+    color: #101d3a;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #e98b00;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.buy-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #101d3a;
+    color: white;
+    padding: 11px 28px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #ff9f1c;
+    color: #101d3a;
+}
+
+/* Special Offers */
+.offers {
+    background: linear-gradient(120deg, #101d3a, #244b80);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.offers h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.offers h3 {
+    font-size: 42px;
+    color: #ffb13b;
+    margin-bottom: 15px;
+}
+
+.offers p {
+    margin-bottom: 25px;
+}
+
+/* About Us */
+.about {
+    padding: 70px 9%;
+    text-align: center;
+}
+
+.about > p {
+    max-width: 850px;
+    margin: 20px auto 40px;
+    color: #666;
+    line-height: 1.9;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.features div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.features h3 {
+    margin-bottom: 12px;
+    color: #101d3a;
+}
+
+.features p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Contact */
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #eef1f8;
+}
+
+.contact > p {
+    color: #666;
+    margin: 15px 0 25px;
+}
+
+.contact-info {
+    line-height: 2.5;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Footer */
+footer {
+    background-color: #101d3a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-top: 10px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    header {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
